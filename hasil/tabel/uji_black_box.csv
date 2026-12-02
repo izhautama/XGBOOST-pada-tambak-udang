@@ -19,4 +19,4 @@
 18,Perintah terminal (main.py),Kolom wajib hilang,file tanpa kolom Aerator,Prediksi dibatalkan dengan pesan 'Kolom wajib tidak ditemukan',Kolom wajib tidak ditemukan: Aerator,Berhasil
 19,Perintah terminal (main.py),Teks pendidikan tidak dikenal,FarmerEduaction = 'SMA',Prediksi dibatalkan dengan pesan 'tidak dikenal',"FarmerEduaction tidak dikenal di baris 1, 2, 3, 4, 5; pilihan: No, Primary, Junior Seconda",Berhasil
 20,Perintah terminal (main.py),Isian bukan angka,Area_ha = 'satu hektar',Prediksi dibatalkan dengan pesan 'berisi bukan angka',"Area_ha berisi bukan angka di baris 1, 2, 3, 4, 5",Berhasil
-21,Perintah terminal (main.py),File tidak ditemukan,path file yang tidak ada,Muncul pesan 'File tidak ditemukan',File tidak ditemukan: C:\Users\Ismai\AppData\Local\Temp\uji_wsd_ai79cj7k\tidak_ada.csv,Berhasil
+21,Perintah terminal (main.py),File tidak ditemukan,path file yang tidak ada,Muncul pesan 'File tidak ditemukan',File tidak ditemukan: C:\Users\Ismai\AppData\Local\Temp\uji_wsd_jb7wnu5t\tidak_ada.csv,Berhasil

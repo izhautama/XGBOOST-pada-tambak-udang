@@ -1,8 +1,11 @@
 """Memuat dataset, mengubah kolom teks menjadi angka, dan memeriksa data lapangan."""
 
+from functools import lru_cache
+
 import pandas as pd
 
 import config
+from wsd import kamus
 
 
 def muat_dataset() -> pd.DataFrame:
@@ -68,7 +71,7 @@ def periksa_data_lapangan(df: pd.DataFrame, metadata: dict) -> tuple[pd.DataFram
 
     salah = []
     pendidikan = df[config.KOLOM_PENDIDIKAN].astype("string").str.strip()
-    asing = ~pendidikan.isin(config.URUTAN_PENDIDIKAN)
+    asing = pendidikan.notna() & ~pendidikan.isin(config.URUTAN_PENDIDIKAN)
     if asing.any():
         salah.append(
             f"{config.KOLOM_PENDIDIKAN} tidak dikenal di baris {_baris(asing)}; "
@@ -87,6 +90,16 @@ def periksa_data_lapangan(df: pd.DataFrame, metadata: dict) -> tuple[pd.DataFram
     if salah:
         raise ValueError("\n".join(salah))
 
+    # Isian berkode (pilihan, ya/tidak, pendidikan) yang dikosongkan dianggap "tidak tahu". Kodenya nominal, jadi
+    # rata-rata (mis. 2,7) tidak bermakna; dipakai nilai paling umum pada data latih.
+    kode = [k for k in wajib if k in kamus.KAMUS and kamus.KAMUS[k]["tipe"] in ("pilihan", "yatidak")]
+    modus = _modus_dataset(tuple(kode))
+    tidak_tahu = {}
+    for kolom in kode:
+        kosong_kode = df[kolom].isna()
+        tidak_tahu[kolom] = kosong_kode
+        df.loc[kosong_kode, kolom] = modus[kolom]
+
     zona_dikenal = df[config.KOLOM_ZONA].isin(config.DAFTAR_ZONA)
     peringatan = []
     for i, baris in df.iterrows():
@@ -94,7 +107,12 @@ def periksa_data_lapangan(df: pd.DataFrame, metadata: dict) -> tuple[pd.DataFram
         if not zona_dikenal[i]:
             catatan.append("zona kosong/di luar data latih: peluang dihitung sebagai rata-rata tiga zona "
                            "penelitian (hasil kurang dapat diandalkan)")
-        kosong = [k for k in kolom_angka if pd.isna(baris[k])]
+        belum = [kamus.KAMUS[k]["label"] for k in kode if tidak_tahu[k][i]]
+        if belum:
+            catatan.append("tidak diketahui, diisi nilai paling umum data latih: " + ", ".join(belum))
+            if len(belum) >= 5:
+                catatan.append(f"{len(belum)} isian tidak diketahui, hasil kurang dapat diandalkan")
+        kosong = [k for k in kolom_angka if k not in kode and pd.isna(baris[k])]
         if kosong:
             catatan.append("kosong diisi rata-rata data latih: " + ", ".join(kosong))
         luar = [
@@ -111,3 +129,10 @@ def periksa_data_lapangan(df: pd.DataFrame, metadata: dict) -> tuple[pd.DataFram
 def _baris(mask: pd.Series) -> str:
     """Nomor baris (mulai 1, seperti di Excel tanpa header) untuk pesan kesalahan."""
     return ", ".join(str(i + 1) for i in mask[mask].index)
+
+
+@lru_cache(maxsize=1)
+def _modus_dataset(kolom: tuple) -> dict:
+    """Nilai paling umum tiap kolom berkode pada dataset latih (untuk isian 'tidak tahu')."""
+    mentah = muat_dataset()
+    return {k: mentah[k].mode()[0] for k in kolom}

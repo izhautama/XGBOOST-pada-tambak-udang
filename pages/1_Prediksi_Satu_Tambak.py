@@ -157,16 +157,22 @@ if st.session_state.lat is not None:
 
 
 # ================================================================= 2. FORMULIR
+TIDAK_TAHU = "__tidak_tahu__"  # opsi 'Tidak tahu / tidak sesuai': dikosongkan, lalu diisi nilai paling umum data latih
+
+
 def isian(kolom: str):
-    """Satu isian formulir sesuai tipe di kamus. Return nilai dalam satuan formulir."""
+    """Satu isian formulir sesuai tipe di kamus. Return nilai dalam satuan formulir (NaN = tidak tahu)."""
     info = kamus.KAMUS[kolom]
     if info["tipe"] == "yatidak":
-        return st.radio(info["label"], [1, 0], index=[1, 0].index(int(awal[kolom])),
-                        format_func=kamus.YA_TIDAK.get, horizontal=True, key=kolom)
+        pilihan = [1, 0, TIDAK_TAHU]
+        nilai_pilihan = st.radio(info["label"], pilihan, index=pilihan.index(int(awal[kolom])),
+                                 format_func=lambda k: kamus.YA_TIDAK.get(k, "Tidak tahu"), horizontal=True, key=kolom)
+        return np.nan if nilai_pilihan == TIDAK_TAHU else nilai_pilihan
     if info["tipe"] == "pilihan":
-        pilihan = list(info["opsi"])
-        return st.selectbox(info["label"], pilihan, index=pilihan.index(awal[kolom]),
-                            format_func=info["opsi"].get, key=kolom)
+        pilihan = list(info["opsi"]) + [TIDAK_TAHU]
+        nilai_pilihan = st.selectbox(info["label"], pilihan, index=pilihan.index(awal[kolom]),
+                                     format_func=lambda k: info["opsi"].get(k, "Tidak tahu / tidak sesuai"), key=kolom)
+        return np.nan if nilai_pilihan == TIDAK_TAHU else nilai_pilihan
     teks = f"{info['label']} ({info['satuan']})" if info.get("satuan") else info["label"]
     if info.get("opsional") and st.checkbox(f"{info['label']} tidak diukur", key=f"kosong_{kolom}"):
         return np.nan
@@ -182,13 +188,17 @@ for kolom, info in kamus.KAMUS.items():
 
 with st.form("formulir"):
     nama_tambak = st.text_input("Nama tambak / pemilik (opsional)", max_chars=80)
-    nilai = {}
+    nilai, catatan = {}, {}
     for tab, (nama_kelompok, daftar) in zip(st.tabs(list(kelompok)), kelompok.items()):
         with tab:
             kolom_kiri_kanan = st.columns(2)
             for i, kolom in enumerate(daftar):
                 with kolom_kiri_kanan[i % 2]:
                     nilai[kolom] = isian(kolom)
+            catatan[nama_kelompok] = st.text_area(
+                "Catatan lain (opsional)", key=f"catatan_{nama_kelompok}", max_chars=300, height=68,
+                placeholder="Tulis kondisi khusus yang tidak ada di pilihan. Catatan ini disimpan di riwayat, "
+                            "tetapi tidak memengaruhi prediksi.")
     kirim = st.form_submit_button("🔍 Prediksi risiko", type="primary", width="stretch")
 
 if kirim:
@@ -210,7 +220,8 @@ if kirim:
                 baris=hasil.iloc[0].to_dict(),
                 faktor=penjelasan.faktor_satu_tambak(nilai_shap[0]),
                 alamat=geolokasi.teks_alamat({k: st.session_state[f"al_{k}"] for k in geolokasi.KOLOM_ALAMAT}),
-                isian={k: (None if isinstance(v, float) and math.isnan(v) else v) for k, v in nilai.items()},
+                isian={**{k: (None if isinstance(v, float) and math.isnan(v) else v) for k, v in nilai.items()},
+                       "_catatan": {k: v.strip() for k, v in catatan.items() if v.strip()}},
                 tersimpan=False,
             )
 
@@ -223,6 +234,9 @@ if h:
         st.caption(f"📍 {h['alamat']}")
     for catatan in filter(None, b["Peringatan"].split("; ")):
         st.warning(catatan)
+    if h["isian"].get("_catatan"):
+        st.info("Catatan Anda (tidak memengaruhi prediksi): "
+                + "; ".join(f"{k}: {v}" for k, v in h["isian"]["_catatan"].items()), icon="📝")
 
     kiri, kanan = st.columns([1, 2])
     with kiri:

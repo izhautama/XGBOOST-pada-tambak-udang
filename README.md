@@ -12,6 +12,7 @@ XGBoost + SHAP + peta sebaran tambak. Alur mengikuti Abdurrosyid & Almais (2025,
 ├── config.py              ← SEMUA pengaturan (path, kolom, grid, skala, seed, batas risiko)
 ├── main.py                ← perintah terminal: eksperimen | latih | prediksi | contoh
 ├── uji_black_box.py       ← uji black-box aplikasi web + perintah terminal → hasil/tabel/uji_black_box.csv
+├── uji_isian_tidak_tahu.py ← uji tambahan isian "Tidak tahu" dan catatan bebas
 ├── Beranda.py             ← aplikasi web: halaman awal (streamlit run Beranda.py)
 ├── pages/                 ← halaman aplikasi web (otomatis muncul di menu samping)
 │   ├── 1_Prediksi_Satu_Tambak.py    untuk petambak: lokasi di peta + formulir berbahasa awam
@@ -100,6 +101,7 @@ Atau lewat terminal (venv aktif):
 | `python main.py sensitivitas` | Analisis sensitivitas + pencarian peningkatan akurasi (nested CV, kalibrasi, spasial) → `hasil/tabel/sensitivitas_*.csv`; tidak mengubah tabel paper | ±8 menit |
 | `streamlit run Beranda.py` | Aplikasi web (prediksi satu/banyak tambak, riwayat, peta) | — |
 | `python uji_black_box.py` | Uji black-box 21 kasus (aplikasi web, tanpa internet, terminal) → `hasil/tabel/uji_black_box.csv` | ±1 menit |
+| `python uji_isian_tidak_tahu.py` | 7 uji tambahan: opsi "Tidak tahu / tidak sesuai" (diisi nilai paling umum data latih, dengan peringatan) dan kolom "Catatan lain" (tersimpan di riwayat, tidak memengaruhi prediksi) | ±30 detik |
 
 ## Keluaran untuk naskah (Bab III–IV)
 
