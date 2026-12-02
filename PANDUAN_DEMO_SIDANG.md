@@ -7,7 +7,7 @@ isian bawaan. Jika eksperimen dijalankan ulang tanpa mengubah kode, angkanya tet
 
 - [ ] Laptop terisi penuh dan charger dibawa.
 - [ ] Klik dua kali `Jalankan_Aplikasi.bat` sekali untuk memastikan aplikasi terbuka, lalu tutup.
-- [ ] Jalankan `python uji_black_box.py` (±1 menit). Hasilnya harus **21/21 kasus berhasil**.
+- [ ] Jalankan `python uji_black_box.py` (±1 menit). Hasilnya harus **21/21 kasus berhasil**. Lalu jalankan `python uji_isian_tidak_tahu.py`: harus **7/7 kasus tambahan berhasil**.
 - [ ] Siapkan internet (hotspot ponsel). Tanpa internet, **prediksi tetap berjalan**, tetapi latar peta,
       daftar wilayah, pencarian alamat, dan nama alamat otomatis tidak tampil (lihat bagian 4).
 - [ ] Salin arsip program (`07_Program_Final_sidang_*.zip`) ke flashdisk sebagai cadangan.
@@ -35,6 +35,49 @@ isian bawaan. Jika eksperimen dijalankan ulang tanpa mengubah kode, angkanya tet
 | 9 | Panduan dan Batasan | Gulir ke **Batasan** | Data Bangladesh 2017–2018, belum tervalidasi di Indonesia, bukan pengganti PCR |
 
 Catatan: contoh 5 tambak diambil dari dataset penelitian, jadi hanya contoh format, bukan validasi lapangan.
+
+### 3b. Skenario tiga tingkat risiko (satu tambak, lokasi Khulna)
+
+Mulai dari **Coba lokasi tambak penelitian (Khulna, Bangladesh)**. Ubah hanya isian di tabel, biarkan yang lain bawaan,
+lalu tekan **Prediksi risiko**. Angka di bawah sudah dijalankan di aplikasi dan sama dengan perhitungan program.
+
+| Tingkat | Tab *Pengelolaan air* | Tab *Riwayat penyakit* | Hasil |
+|---|---|---|---|
+| Tinggi | bawaan (*7–28 hari sekali*, reservoir *Tidak*) | bawaan (**65**) | **82,9%**, risiko **Tinggi** |
+| Sedang | **Seberapa sering air diganti** = *7–28 hari sekali*; **Punya kolam tandon (reservoir)?** = *Ya* | **30** | **55,2%**, risiko **Sedang** |
+| Rendah | **Seberapa sering air diganti** = *Lebih dari 42 hari sekali*; **Punya kolam tandon** = *Ya* | **0** | **12,9%**, risiko **Rendah** (muncul peringatan "di luar rentang data latih: PreviousPrevalence(%)", karena 0% tidak ada di data latih) |
+
+Urutan demo yang aman: Tinggi (tanpa mengubah apa pun), lalu Sedang, lalu Rendah. Isian angka diketik di kotak, lalu
+tekan Tab sebelum **Prediksi risiko**. Dropdown dibuka dengan satu klik, lalu pilih opsinya.
+
+### 3c. Isian "Tidak tahu / tidak sesuai" dan "Catatan lain"
+
+1. Kembali ke isian bawaan (Tinggi). Pada tab *Pengelolaan air*, pilih **Seberapa sering air diganti** = *Tidak tahu / tidak sesuai*.
+2. Tulis di kolom **Catatan lain**: "Air diganti mengikuti pasang surut, tidak teratur."
+3. Tekan **Prediksi risiko**.
+4. Yang muncul: peringatan *"tidak diketahui, diisi nilai paling umum data latih: Seberapa sering air diganti"*,
+   catatan Anda tampil dengan keterangan *tidak memengaruhi prediksi*, dan peluang **82,9%** (sama dengan isian bawaan,
+   karena nilai bawaan memang nilai paling umum data latih).
+5. Penjelasan untuk penguji: isian berkode (pilihan dan Ya/Tidak) hanya berlaku pada kode kuesioner Hasan dan Haque. Nilai
+   di luar opsi tidak punya arti bagi model, jadi pengguna memilih *Tidak tahu*, dan program memakai nilai paling umum
+   dengan peringatan. Bila lima isian atau lebih tidak diketahui, muncul peringatan hasil kurang dapat diandalkan.
+
+### 3d. Unggah banyak tambak dengan berkas demo (9 tambak)
+
+1. Buka **Prediksi Banyak Tambak**. Unggah `data/demo_banyak_tambak.csv` (alih-alih contoh 5 tambak).
+2. Yang muncul: **Jumlah tambak 9**, **Risiko tinggi 3**, **Baris dengan peringatan 3**.
+
+| ID_Tambak | Peluang | Kategori |
+|---|---|---|
+| Rendah-1 (Khulna) | 0,167 | Rendah |
+| Rendah-2 (Satkhira), Rendah-3 (Bagerhat) | 0,198 | Rendah |
+| Sedang-1 (Bagerhat), Sedang-2 (Satkhira) | 0,515 | Sedang |
+| Sedang-3 (Khulna) | 0,519 | Sedang |
+| Tinggi-1 (Bagerhat), Tinggi-2 (Satkhira) | 0,851 | Tinggi |
+| Tinggi-3 (Khulna) | 0,869 | Tinggi |
+
+3. Gulir ke **Alasan prediksi per tambak (SHAP)** dan pilih satu tambak untuk memperlihatkan waterfall.
+4. Berkas ini dibuat untuk demo (nilai tambak disusun dari isian bawaan), bukan data lapangan.
 
 ## 4. Jika internet tidak tersedia
 
