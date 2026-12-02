@@ -1,0 +1,3 @@
+gambar,SlNo,zona,aktual,peluang_terinfeksi,log_odds_dasar,log_odds_tambak,lima_faktor_terbesar
+gambar10_shap_waterfall_risiko_tinggi.png,35,Satkhira,1,0.9113224148750305,0.49421972036361694,2.3298892974853516,Zone_Khulna (+0.402); PreviousPrevalence(%) (+0.330); WaterExchangeFrequency (+0.267); ChemicalUsePondPreparation (+0.163); WaterSource_DirectNatural (+0.107)
+gambar11_shap_waterfall_risiko_rendah.png,136,Khulna,0,0.2532312870025635,0.49421972036361694,-1.0814521312713623,WaterExchangeFrequency (-0.513); GherDepth_ft (-0.508); Zone_Khulna (-0.359); Temperature (-0.216); PreviousPrevalence(%) (+0.129)

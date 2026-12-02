@@ -1,0 +1,46 @@
+variabel,keterangan,tipe,n_terisi,n_kosong,min,max,rata2,sd,jumlah_nilai_unik
+FarmerAge,Usia petambak,numerik,233,0,17.0,80.0,42.09871244635193,12.192198186173075,51
+FarmerEduaction,Pendidikan terakhir petambak,ordinal (teks),233,0,,,,,8
+InvolveWithShrimpFarming,Lama pengalaman budi daya udang,numerik,233,0,1.0,45.0,14.768240343347639,7.743040528864696,31
+Zone,,kategori (teks),233,0,,,,,3
+PriorLandUse,Penggunaan lahan sebelum jadi tambak,kategori (kode DataCoding),233,0,1.0,3.0,2.708154506437768,0.7075775406447432,2
+Area_ha,Luas kolam produksi,numerik,233,0,0.012145748987854251,60.121457489878544,1.8607322201178087,6.035373470772412,107
+SoilType,Jenis tanah dominan,kategori (kode DataCoding),233,0,1.0,3.0,2.11587982832618,0.6154310398467622,3
+CanalDepth_ft,Kedalaman saluran/kanal,numerik,233,0,0.0,42.0,4.25107296137339,3.07735208036881,18
+GherDepth_ft,Kedalaman air tambak,numerik,233,0,0.8,8.0,2.5570815450643773,1.2246583187289772,17
+Operator,Tambak dikelola langsung oleh pemilik?,"biner (1 = ya, 0 = tidak)",233,0,0.0,1.0,0.8454935622317596,0.36221164655216664,2
+FertilizerUse,Penggunaan pupuk,kategori (kode DataCoding),233,0,1.0,4.0,2.9871244635193133,0.980326681543203,4
+ChemicalUsePondPreparation,Bahan untuk persiapan kolam,kategori (kode DataCoding),233,0,1.0,3.0,1.3261802575107295,0.7404865025580296,2
+ChemicalUseWaterTreatment,Bahan untuk perlakuan air,kategori (kode DataCoding),233,0,1.0,3.0,1.703862660944206,0.957201658763419,2
+Aerator,Memakai kincir/aerator?,"biner (1 = ya, 0 = tidak)",233,0,0.0,1.0,0.09871244635193133,0.2989176865556803,2
+GherDryAfterHarvest,Dasar tambak dikeringkan setelah panen?,"biner (1 = ya, 0 = tidak)",233,0,0.0,1.0,0.9699570815450643,0.1710729272150584,2
+SludgeRemovalMethods,Cara membuang lumpur,kategori (kode DataCoding),233,0,1.0,5.0,2.708154506437768,1.1673623865544513,4
+SludgeRemovalInterval,Seberapa sering lumpur dibuang,kategori (kode DataCoding),233,0,1.0,3.0,2.0300429184549356,0.5677758313822373,3
+MaintainAndRepairDikes,Cara memperbaiki pematang,kategori (kode DataCoding),233,0,1.0,4.0,2.0300429184549356,0.4490876746576073,3
+PeriodOfFallow,Lama istirahat (bera) kolam antar-siklus,numerik,233,0,30.0,180.0,53.17167381974249,25.06088560431291,19
+WaterSource_DirectNatural,Sumber air alami langsung,kategori (kode DataCoding),233,0,0.0,3.0,0.6266094420600858,0.7892462069945544,4
+WaterSource_IndirectNatural,Sumber air tidak langsung,kategori (kode DataCoding),233,0,0.0,4.0,1.386266094420601,1.5442273644209557,4
+WaterComingViaOtherFarms,Air masuk melewati tambak lain?,"biner (1 = ya, 0 = tidak)",233,0,0.0,1.0,0.2017167381974249,0.40214571741794125,2
+Reservoir,Punya kolam tandon (reservoir)?,"biner (1 = ya, 0 = tidak)",233,0,0.0,1.0,0.06866952789699571,0.25343576647987487,2
+WaterExchangeFrequency,Seberapa sering air diganti,kategori (kode DataCoding),233,0,1.0,4.0,2.703862660944206,1.236245922564229,4
+InletOutlet,Saluran masuk dan keluar air sama?,"biner (1 = ya, 0 = tidak)",233,0,0.0,1.0,0.6566523605150214,0.47584855621663463,2
+CultureMethod,Metode budi daya,kategori (kode DataCoding),233,0,1.0,4.0,1.7510729613733906,1.1248797479019257,3
+SourceOfFingerling,Asal benur,kategori (kode DataCoding),233,0,1.0,3.0,1.9356223175965666,0.541526954959819,3
+StockingDensity_PL/40MeterSquare,Padat tebar,numerik,233,0,20.0,1111.0,234.068669527897,201.74752595679516,118
+StockingAge_Days,Umur benur saat ditebar,numerik,233,0,3.0,45.0,15.351931330472103,8.183546790006744,23
+PLQuality,Kualitas benur,kategori (kode DataCoding),233,0,1.0,3.0,1.9356223175965666,0.40489640418317824,3
+CropRotation,Melakukan rotasi komoditas (mis. udang-padi)?,"biner (1 = ya, 0 = tidak)",233,0,0.0,1.0,0.4892703862660944,0.500961041767967,2
+FeedType,Jenis pakan,kategori (kode DataCoding),233,0,1.0,5.0,2.8540772532188843,1.3015882648701143,5
+FeedAdditives,Memakai suplemen/aditif pakan?,"biner (1 = ya, 0 = tidak)",233,0,0.0,1.0,0.38626609442060084,0.4879410096400589,2
+BirdScare,Ada jaring/pengusir burung?,"biner (1 = ya, 0 = tidak)",233,0,0.0,1.0,0.04291845493562232,0.20310961295188504,2
+CrabFench,Ada pagar penghalang kepiting?,"biner (1 = ya, 0 = tidak)",233,0,0.0,1.0,0.09012875536480687,0.28698263897793064,2
+FootBath,Ada bak celup kaki (desinfektan) di pintu masuk?,"biner (1 = ya, 0 = tidak)",233,0,0.0,1.0,0.09012875536480687,0.28698263897793064,2
+LimitedAccess,Akses orang ke tambak dibatasi?,"biner (1 = ya, 0 = tidak)",233,0,0.0,1.0,0.1072961373390558,0.3101556656336794,2
+SameEquipmentForWholeCultureArea,Satu set peralatan dipakai untuk semua kolam?,"biner (1 = ya, 0 = tidak)",233,0,0.0,1.0,0.8583690987124464,0.3494218146570644,2
+CulturePractice,Sistem budi daya,kategori (kode DataCoding),233,0,1.0,2.0,1.909871244635193,0.28698263897793064,2
+Temperature,Suhu air,numerik,164,69,23.0,37.0,29.701219512195124,3.2713290258991923,15
+pH,pH air,numerik,168,65,4.0,11.0,7.723214285714286,0.8824281426045775,19
+Salinity,Salinitas (kadar garam),numerik,166,67,2.0,28.0,11.303012048192771,3.862679627264506,25
+PreviousPrevalence(%),Persentase udang terserang WSD pada siklus sebelumnya,numerik,233,0,10.0,100.0,58.24034334763949,29.429089289907164,17
+CurrentPrevalance(%),,numerik (%),233,0,0.0,100.0,35.9656652360515,36.78090568405262,15
+VirusDetected,,target biner (1 = terinfeksi),233,0,0.0,1.0,0.6180257510729614,0.4869162811523819,2

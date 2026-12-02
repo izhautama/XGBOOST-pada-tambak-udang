@@ -1,0 +1,7 @@
+kode,skenario,CurrentPrevalance,jumlah_fitur,skala,n_latih,n_uji,penalaan,seed
+A1,A,disertakan,46,70:30,163,70,grid search 48 kombinasi x 5-fold stratified CV (F1),42
+A2,A,disertakan,46,80:20,186,47,grid search 48 kombinasi x 5-fold stratified CV (F1),42
+A3,A,disertakan,46,90:10,209,24,grid search 48 kombinasi x 5-fold stratified CV (F1),42
+B1,B,dikeluarkan,45,70:30,163,70,grid search 48 kombinasi x 5-fold stratified CV (F1),42
+B2,B,dikeluarkan,45,80:20,186,47,grid search 48 kombinasi x 5-fold stratified CV (F1),42
+B3,B,dikeluarkan,45,90:10,209,24,grid search 48 kombinasi x 5-fold stratified CV (F1),42

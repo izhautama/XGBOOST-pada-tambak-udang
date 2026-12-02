@@ -1,0 +1,4 @@
+skala,n_latih,latih_terinfeksi,latih_tidak_terinfeksi,n_uji,uji_terinfeksi,uji_tidak_terinfeksi,poin_akurasi_per_kesalahan
+70:30,163,101,62,70,43,27,1.4285714285714286
+80:20,186,115,71,47,29,18,2.127659574468085
+90:10,209,129,80,24,15,9,4.166666666666667

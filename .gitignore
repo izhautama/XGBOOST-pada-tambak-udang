@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+# riwayat prediksi lokal (data uji pengguna), dibuat otomatis oleh aplikasi
+hasil/riwayat_prediksi.db
+hasil/riwayat_prediksi.db-*
+# cadangan sementara
+*.tmp
+~$*

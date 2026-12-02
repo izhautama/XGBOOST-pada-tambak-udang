@@ -1,0 +1,22 @@
+﻿no,halaman,kasus_uji,masukan,hasil_diharapkan,hasil_aktual,status
+1,Beranda,Membuka beranda,Membuka aplikasi,Judul aplikasi dan tautan menu tampil tanpa galat,Judul: 🦐 Prediksi Risiko White Spot Disease Tambak Udang,Berhasil
+2,Prediksi Satu Tambak,Prediksi tanpa lokasi,Tekan Prediksi risiko sebelum memilih lokasi,Muncul pesan galat meminta lokasi dipilih,Pilih lokasi tambak dulu pada langkah 1.,Berhasil
+3,Prediksi Satu Tambak,Zona otomatis dari koordinat,Tekan tombol contoh lokasi Khulna,Zona terdeteksi otomatis = Khulna,"Zona terdeteksi otomatis: Khulna (tambak penelitian terdekat 0,0 km).",Berhasil
+4,Prediksi Satu Tambak,Prediksi dengan isian bawaan,"Lokasi Khulna, formulir tidak diubah, tekan Prediksi risiko","Gauge peluang, kategori risiko, dan grafik 5 faktor SHAP tampil","Peluang 82,9%, risiko Tinggi, 2 grafik",Berhasil
+5,Prediksi Satu Tambak,Lokasi di luar wilayah data latih,"Koordinat -7,45; 112,72 (Sidoarjo)",Muncul peringatan lokasi di luar wilayah data latih,"Tambak ini 4.168 km dari tambak penelitian terdekat (di luar wilayah data latih: Khulna, B",Berhasil
+6,Prediksi Satu Tambak,Prediksi di luar zona penelitian,"Lokasi Sidoarjo, formulir sama dengan kasus sebelumnya",Peluang berada di antara peluang tiga zona penelitian dan diberi peringatan rata-rata tiga zona,"Peluang 85,5%; Khulna/Bagerhat/Satkhira = 82,9%/86,7%/86,7%",Berhasil
+7,Prediksi Satu Tambak,Suhu air tidak diukur,"Centang 'Suhu air tidak diukur', tekan Prediksi risiko",Prediksi tetap dibuat dan muncul peringatan suhu diisi rata-rata data latih,kosong diisi rata-rata data latih: Temperature,Berhasil
+8,Riwayat dan Peta,Riwayat masih kosong,Membuka halaman riwayat sebelum menyimpan,Muncul petunjuk belum ada hasil tersimpan,Belum ada hasil yang disimpan. Buka halaman **Prediksi Satu ,Berhasil
+9,Prediksi Satu Tambak,Menyimpan hasil prediksi,Tekan Simpan ke riwayat & peta,Muncul konfirmasi tersimpan,Tersimpan. Lihat di halaman **Riwayat dan Peta**.,Berhasil
+10,Riwayat dan Peta,Menampilkan riwayat,Membuka halaman riwayat setelah menyimpan 1 tambak,Jumlah tambak tersimpan = 1 dan tabel riwayat tampil,Tambak tersimpan = 1,Berhasil
+11,Riwayat dan Peta,Menghapus riwayat,"Pilih data #1, tekan Hapus",Data terhapus dan halaman kembali kosong,riwayat kosong,Berhasil
+12,Prediksi Banyak Tambak,Prediksi contoh 5 tambak,Centang 'Coba dengan contoh data (5 tambak)',"Tabel 5 tambak berisi peluang, kategori, dan faktor SHAP tampil","Jumlah tambak = 5, baris tabel = 5",Berhasil
+13,Peta Data Penelitian,Peta data penelitian,Membuka halaman peta,Tabel sebaran 3 zona tampil tanpa galat,3 baris zona,Berhasil
+14,Kinerja Model,Kinerja model,Membuka halaman kinerja,8 tab hasil tampil; tabel hasil utama 2 skenario x 3 skala,"8 tab, 6 baris hasil utama",Berhasil
+15,Panduan dan Batasan,Panduan dan batasan,Membuka halaman panduan,Bagian batasan model tampil,bagian Batasan tampil,Berhasil
+16,Prediksi Satu Tambak,Layanan lokasi tidak tersedia (tanpa internet),API wilayah dan Nominatim tidak dapat dihubungi; tombol contoh lokasi + Prediksi risiko,"Muncul peringatan layanan lokasi, prediksi tetap berjalan","Peluang 82,9%, peringatan layanan lokasi tampil",Berhasil
+17,Perintah terminal (main.py),Prediksi file data lapangan,python main.py prediksi data/contoh_data_lapangan.csv,Tabel prediksi 5 tambak tercetak dan file hasil tersimpan,"kode keluar 0, 5 baris",Berhasil
+18,Perintah terminal (main.py),Kolom wajib hilang,file tanpa kolom Aerator,Prediksi dibatalkan dengan pesan 'Kolom wajib tidak ditemukan',Kolom wajib tidak ditemukan: Aerator,Berhasil
+19,Perintah terminal (main.py),Teks pendidikan tidak dikenal,FarmerEduaction = 'SMA',Prediksi dibatalkan dengan pesan 'tidak dikenal',"FarmerEduaction tidak dikenal di baris 1, 2, 3, 4, 5; pilihan: No, Primary, Junior Seconda",Berhasil
+20,Perintah terminal (main.py),Isian bukan angka,Area_ha = 'satu hektar',Prediksi dibatalkan dengan pesan 'berisi bukan angka',"Area_ha berisi bukan angka di baris 1, 2, 3, 4, 5",Berhasil
+21,Perintah terminal (main.py),File tidak ditemukan,path file yang tidak ada,Muncul pesan 'File tidak ditemukan',File tidak ditemukan: C:\Users\Ismai\AppData\Local\Temp\uji_wsd_ai79cj7k\tidak_ada.csv,Berhasil

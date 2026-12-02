@@ -1,0 +1,16 @@
+{
+  "dibuat": "2026-12-03 03:30:23",
+  "durasi_detik": 166.5,
+  "hiperparameter_permutasi": {
+    "learning_rate": 0.05,
+    "max_depth": 4,
+    "n_estimators": 50
+  },
+  "permutasi": {
+    "roc_auc_asli": 0.7035126694355903,
+    "roc_auc_acak_rata2": 0.5028360684503687,
+    "roc_auc_acak_sd": 0.05175544810020041,
+    "n_permutasi": 500,
+    "p_value": 0.001996007984031936
+  }
+}

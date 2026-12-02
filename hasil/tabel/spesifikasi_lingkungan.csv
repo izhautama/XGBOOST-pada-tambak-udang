@@ -1,0 +1,19 @@
+kelompok,komponen,keterangan
+Perangkat keras,Prosesor,AMD Ryzen 5 5600H with Radeon Graphics
+Perangkat keras,Jumlah inti logis,12
+Perangkat keras,RAM,"13,9 GB"
+Perangkat keras,GPU,tidak dipakai (XGBoost dijalankan di CPU)
+Perangkat lunak,Sistem operasi,Windows-11-10.0.26300-SP0
+Perangkat lunak,Python,3.12.10
+Pustaka Python,pandas,3.1.2
+Pustaka Python,numpy,2.5.5
+Pustaka Python,scikit-learn,1.9.1
+Pustaka Python,xgboost,3.4.1
+Pustaka Python,shap,0.54.1
+Pustaka Python,matplotlib,3.11.2
+Pustaka Python,openpyxl,3.1.5
+Pustaka Python,joblib,1.6.0
+Pustaka Python,folium,1.0.0
+Pustaka Python,streamlit,1.68.0
+Pustaka Python,streamlit-folium,0.28.1
+Pustaka Python,plotly,7.2.0

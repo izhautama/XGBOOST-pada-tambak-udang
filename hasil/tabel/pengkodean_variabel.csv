@@ -1,0 +1,12 @@
+variabel,nilai_asli,arti,hasil_kode
+FarmerEduaction,No,Tidak sekolah,0
+FarmerEduaction,Primary,SD,1
+FarmerEduaction,Junior Secondary,SMP,2
+FarmerEduaction,Secondary,SMA kelas 10,3
+FarmerEduaction,Higher Secondary,SMA/SMK lulus,4
+FarmerEduaction,Diploma,Diploma,5
+FarmerEduaction,Bachelor's,Sarjana (S1),6
+FarmerEduaction,Master's,Magister (S2),7
+Zone,Bagerhat,Zona Bagerhat,"Zone_Bagerhat = 1, Zone_Khulna = 0, Zone_Satkhira = 0"
+Zone,Khulna,Zona Khulna,"Zone_Bagerhat = 0, Zone_Khulna = 1, Zone_Satkhira = 0"
+Zone,Satkhira,Zona Satkhira,"Zone_Bagerhat = 0, Zone_Khulna = 0, Zone_Satkhira = 1"

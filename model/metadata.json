@@ -1,0 +1,295 @@
+{
+  "dibuat": "2026-12-03 03:30:49",
+  "skenario": "B (tanpa CurrentPrevalance)",
+  "jumlah_data_latih": 233,
+  "hiperparameter": {
+    "learning_rate": 0.2,
+    "max_depth": 2,
+    "n_estimators": 50
+  },
+  "kriteria_tuning": "ROC-AUC",
+  "kinerja_validasi_silang": {
+    "f1": {
+      "rata2": 0.7794994948251653,
+      "sd": 0.04099142124932499
+    },
+    "accuracy": {
+      "rata2": 0.7009250693802035,
+      "sd": 0.06058467971750804
+    },
+    "roc_auc": {
+      "rata2": 0.7082241325649032,
+      "sd": 0.0793732321817818
+    },
+    "mcc": {
+      "rata2": 0.3407030704752666,
+      "sd": 0.14852660762849573
+    }
+  },
+  "keterangan_kinerja": "Nested CV (tuning di dalam lipatan; 5-fold x 3 ulangan = 15 lipatan luar): estimasi tanpa bias untuk prosedur 'tuning lalu latih'. Dihitung oleh `python main.py sensitivitas`.",
+  "ambang": 0.5,
+  "fitur": [
+    "FarmerAge",
+    "FarmerEduaction",
+    "InvolveWithShrimpFarming",
+    "PriorLandUse",
+    "Area_ha",
+    "SoilType",
+    "CanalDepth_ft",
+    "GherDepth_ft",
+    "Operator",
+    "FertilizerUse",
+    "ChemicalUsePondPreparation",
+    "ChemicalUseWaterTreatment",
+    "Aerator",
+    "GherDryAfterHarvest",
+    "SludgeRemovalMethods",
+    "SludgeRemovalInterval",
+    "MaintainAndRepairDikes",
+    "PeriodOfFallow",
+    "WaterSource_DirectNatural",
+    "WaterSource_IndirectNatural",
+    "WaterComingViaOtherFarms",
+    "Reservoir",
+    "WaterExchangeFrequency",
+    "InletOutlet",
+    "CultureMethod",
+    "SourceOfFingerling",
+    "StockingDensity_PL/40MeterSquare",
+    "StockingAge_Days",
+    "PLQuality",
+    "CropRotation",
+    "FeedType",
+    "FeedAdditives",
+    "BirdScare",
+    "CrabFench",
+    "FootBath",
+    "LimitedAccess",
+    "SameEquipmentForWholeCultureArea",
+    "CulturePractice",
+    "Temperature",
+    "pH",
+    "Salinity",
+    "PreviousPrevalence(%)",
+    "Zone_Bagerhat",
+    "Zone_Khulna",
+    "Zone_Satkhira"
+  ],
+  "kolom_input": [
+    "FarmerAge",
+    "FarmerEduaction",
+    "InvolveWithShrimpFarming",
+    "Zone",
+    "PriorLandUse",
+    "Area_ha",
+    "SoilType",
+    "CanalDepth_ft",
+    "GherDepth_ft",
+    "Operator",
+    "FertilizerUse",
+    "ChemicalUsePondPreparation",
+    "ChemicalUseWaterTreatment",
+    "Aerator",
+    "GherDryAfterHarvest",
+    "SludgeRemovalMethods",
+    "SludgeRemovalInterval",
+    "MaintainAndRepairDikes",
+    "PeriodOfFallow",
+    "WaterSource_DirectNatural",
+    "WaterSource_IndirectNatural",
+    "WaterComingViaOtherFarms",
+    "Reservoir",
+    "WaterExchangeFrequency",
+    "InletOutlet",
+    "CultureMethod",
+    "SourceOfFingerling",
+    "StockingDensity_PL/40MeterSquare",
+    "StockingAge_Days",
+    "PLQuality",
+    "CropRotation",
+    "FeedType",
+    "FeedAdditives",
+    "BirdScare",
+    "CrabFench",
+    "FootBath",
+    "LimitedAccess",
+    "SameEquipmentForWholeCultureArea",
+    "CulturePractice",
+    "Temperature",
+    "pH",
+    "Salinity",
+    "PreviousPrevalence(%)"
+  ],
+  "rentang": {
+    "FarmerAge": [
+      17.0,
+      80.0
+    ],
+    "InvolveWithShrimpFarming": [
+      1.0,
+      45.0
+    ],
+    "PriorLandUse": [
+      1.0,
+      3.0
+    ],
+    "Area_ha": [
+      0.012145748987854251,
+      60.121457489878544
+    ],
+    "SoilType": [
+      1.0,
+      3.0
+    ],
+    "CanalDepth_ft": [
+      0.0,
+      42.0
+    ],
+    "GherDepth_ft": [
+      0.8,
+      8.0
+    ],
+    "Operator": [
+      0.0,
+      1.0
+    ],
+    "FertilizerUse": [
+      1.0,
+      4.0
+    ],
+    "ChemicalUsePondPreparation": [
+      1.0,
+      3.0
+    ],
+    "ChemicalUseWaterTreatment": [
+      1.0,
+      3.0
+    ],
+    "Aerator": [
+      0.0,
+      1.0
+    ],
+    "GherDryAfterHarvest": [
+      0.0,
+      1.0
+    ],
+    "SludgeRemovalMethods": [
+      1.0,
+      5.0
+    ],
+    "SludgeRemovalInterval": [
+      1.0,
+      3.0
+    ],
+    "MaintainAndRepairDikes": [
+      1.0,
+      4.0
+    ],
+    "PeriodOfFallow": [
+      30.0,
+      180.0
+    ],
+    "WaterSource_DirectNatural": [
+      0.0,
+      3.0
+    ],
+    "WaterSource_IndirectNatural": [
+      0.0,
+      4.0
+    ],
+    "WaterComingViaOtherFarms": [
+      0.0,
+      1.0
+    ],
+    "Reservoir": [
+      0.0,
+      1.0
+    ],
+    "WaterExchangeFrequency": [
+      1.0,
+      4.0
+    ],
+    "InletOutlet": [
+      0.0,
+      1.0
+    ],
+    "CultureMethod": [
+      1.0,
+      4.0
+    ],
+    "SourceOfFingerling": [
+      1.0,
+      3.0
+    ],
+    "StockingDensity_PL/40MeterSquare": [
+      20.0,
+      1111.0
+    ],
+    "StockingAge_Days": [
+      3.0,
+      45.0
+    ],
+    "PLQuality": [
+      1.0,
+      3.0
+    ],
+    "CropRotation": [
+      0.0,
+      1.0
+    ],
+    "FeedType": [
+      1.0,
+      5.0
+    ],
+    "FeedAdditives": [
+      0.0,
+      1.0
+    ],
+    "BirdScare": [
+      0.0,
+      1.0
+    ],
+    "CrabFench": [
+      0.0,
+      1.0
+    ],
+    "FootBath": [
+      0.0,
+      1.0
+    ],
+    "LimitedAccess": [
+      0.0,
+      1.0
+    ],
+    "SameEquipmentForWholeCultureArea": [
+      0.0,
+      1.0
+    ],
+    "CulturePractice": [
+      1.0,
+      2.0
+    ],
+    "Temperature": [
+      23.0,
+      37.0
+    ],
+    "pH": [
+      4.0,
+      11.0
+    ],
+    "Salinity": [
+      2.0,
+      28.0
+    ],
+    "PreviousPrevalence(%)": [
+      10.0,
+      100.0
+    ]
+  },
+  "versi": {
+    "python": "3.12.10",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1"
+  }
+}

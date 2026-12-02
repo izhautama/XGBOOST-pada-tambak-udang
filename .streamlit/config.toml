@@ -1,0 +1,19 @@
+# Pengaturan aplikasi web (dibaca otomatis oleh `streamlit run Beranda.py` dari folder ini).
+
+[client]
+# Sembunyikan menu pengembang (tombol Deploy, Rerun, dll.) saat dipresentasikan.
+toolbarMode = "minimal"
+
+[theme]
+# Tema terang tetap, tidak mengikuti mode gelap laptop; lebih jelas di proyektor.
+base = "light"
+
+[server]
+port = 8501
+# Hanya bisa dibuka dari laptop ini (tanpa izin firewall, tidak terlihat di jaringan ruang sidang).
+address = "localhost"
+
+[browser]
+# Browser dibuka ke http://localhost:8501, bukan IP jaringan (Chrome memblokir http ke IP jaringan).
+serverAddress = "localhost"
+gatherUsageStats = false

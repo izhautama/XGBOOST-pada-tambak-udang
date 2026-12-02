@@ -1,0 +1,6 @@
+ID_Tambak,Peluang_Terinfeksi,Prediksi,Kategori_Risiko,Faktor_Utama_SHAP,Peringatan,Zone,Latitude,Longitude
+T01,0.358,Tidak terinfeksi,Rendah,"Kedalaman air tambak (-0,85); Luas kolam produksi (-0,75); Seberapa sering air diganti (-0,36)",,Khulna,22.801215,89.550397
+T02,0.872,Terinfeksi,Tinggi,"Penggunaan pupuk (+0,61); Seberapa sering air diganti (+0,51); Usia petambak (-0,34)","kosong diisi rata-rata data latih: pH, Salinity",Satkhira,22.6505571,89.0768906
+T03,0.875,Terinfeksi,Tinggi,"Penggunaan pupuk (+0,55); Seberapa sering air diganti (+0,51); Persentase udang terserang WSD pada siklus sebelumnya (+0,26)",,Khulna,22.77351,89.326545
+T04,0.652,Terinfeksi,Tinggi,"Padat tebar (-0,44); Seberapa sering air diganti (+0,34); Lama istirahat (bera) kolam antar-siklus (-0,31)","kosong diisi rata-rata data latih: Temperature, pH, Salinity",Satkhira,22.648485,89.041329
+T05,0.862,Terinfeksi,Tinggi,"Jenis pakan (+0,47); Zona Khulna (+0,41); Persentase udang terserang WSD pada siklus sebelumnya (-0,34)","kosong diisi rata-rata data latih: Temperature, pH, Salinity",Bagerhat,22.674226,89.474704

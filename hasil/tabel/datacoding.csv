@@ -1,0 +1,90 @@
+Variables category,Variables,Variables type,Variables narration,Khulna,Bagerhat,Satkhira
+Site/farm charecteristics,Prior land use,NV,Rich or other crops farming: 3,120.0,23.0,56.0
+Site/farm charecteristics,Prior land use,NV,Wetland or others: 1,30.0,3.0,1.0
+Site/farm charecteristics,Area of production pond (ha),CV,Continuous variable,1.29,2.87,2.91
+Site/farm charecteristics,Dominant soil type,NV,Sandy soil: 3,38.0,3.0,18.0
+Site/farm charecteristics,Dominant soil type,NV,Loam soil: 2,93.0,16.0,33.0
+Site/farm charecteristics,Dominant soil type,NV,Clay soil: 1,19.0,7.0,6.0
+Site/farm charecteristics,Average canal depth,CV,Continuous variable,4.52,4.73,3.32
+Site/farm charecteristics,Average farm depth,CV,Continuous variable,2.7,3.03,1.96
+Site/farm charecteristics,Culture practice,NV,Extensive: 2,131.0,24.0,57.0
+Site/farm charecteristics,Culture practice,NV,Semi-intensive: 1,19.0,2.0,0.0
+Environmental variable,Temperature,CV,Continuous variable,30.2,27.1,29.3
+Environmental variable,pH,CV,Continuous variable,7.8,7.6,7.4
+Environmental variable,Salinity,CV,Continuous variable,7.4,10.2,15.9
+Disease history,Previous prevalence of WSD,CV,Continuous variable,65.1,57.9,45.4
+Disease history,Virus detected (current culture),BV,No: 0,71.0,5.0,13.0
+Disease history,Virus detected (current culture),BV,Yes: 1,79.0,21.0,44.0
+Management variables (Site/farm management),Farm operated by owner,BV,No: 0,26.0,5.0,5.0
+Management variables (Site/farm management),Farm operated by owner,BV,Yes: 1,124.0,21.0,52.0
+Management variables (Site/farm management),Use of fertilizer,NV,No: 4,59.0,9.0,8.0
+Management variables (Site/farm management),Use of fertilizer,NV,Inorganic: 3,62.0,9.0,41.0
+Management variables (Site/farm management),Use of fertilizer,NV,Organic: 2,10.0,8.0,1.0
+Management variables (Site/farm management),Use of fertilizer,NV,Mixed – inorganic and organic: 1,19.0,0.0,7.0
+Management variables (Site/farm management),Chemicals use (pond preparation),NV,Chemical treatments: 3,24.0,7.0,7.0
+Management variables (Site/farm management),Chemicals use (pond preparation),NV,Therapeutic treatments: 1,126.0,19.0,50.0
+Management variables (Site/farm management),Chemicals use (water treatment),NV,Chemical treatments: 3,60.0,11.0,11.0
+Management variables (Site/farm management),Chemicals use (water treatment),NV,Therapeutic treatments: 1,90.0,15.0,46.0
+Management variables (Site/farm management),Use of aerator,BV,No: 0,132.0,22.0,56.0
+Management variables (Site/farm management),Use of aerator,BV,Yes: 1,18.0,4.0,1.0
+Management variables (Site/farm management),Gher drying after harvest,BV,No: 0,6.0,1.0,0.0
+Management variables (Site/farm management),Gher drying after harvest,BV,Yes: 1,144.0,25.0,57.0
+Management variables (Site/farm management),Sludge removal method,NV,No: 5,18.0,3.0,13.0
+Management variables (Site/farm management),Sludge removal method,NV,"Flushing, deposit sludge on farm: 3",62.0,9.0,24.0
+Management variables (Site/farm management),Sludge removal method,NV,"Flushing, deposit sludge on and off farm: 2",48.0,7.0,17.0
+Management variables (Site/farm management),Sludge removal method,NV,"Flushing, deposit sludge off farm: 1",22.0,7.0,3.0
+Management variables (Site/farm management),Sludge removal interval,NV,Never: 1,18.0,3.0,13.0
+Management variables (Site/farm management),Sludge removal interval,NV,1 year: 2,102.0,17.0,39.0
+Management variables (Site/farm management),Sludge removal interval,NV,≥2 year: 3,30.0,6.0,5.0
+Management variables (Site/farm management),Maintain and repair dikes,NV,No repair dikes or repair with the pond bottom soil of other farms: 4,7.0,1.0,1.0
+Management variables (Site/farm management),Maintain and repair dikes,NV,Repair dikes with the pond bottom soil of farm itself: 2,134.0,23.0,56.0
+Management variables (Site/farm management),Maintain and repair dikes,NV,Repair dikes with the soil from fallow land: 1,9.0,2.0,0.0
+Management variables (Site/farm management),Period of fallow (days),CV,Continuous variable ,55.56,57.3,45.0
+Management variables (Water management),Water source (direct natural),NV,Rain water: 3,6.0,1.0,0.0
+Management variables (Water management),Water source (direct natural),NV,Boring water: 2,21.0,0.0,3.0
+Management variables (Water management),Water source (direct natural),NV,Direct from sea or river/tidal: 1,56.0,11.0,10.0
+Management variables (Water management),Water source (direct natural),NV,If not direct natural: 0,67.0,14.0,44.0
+Management variables (Water management),Water source (indirect natural),NV,Water coming via other shrimp farms: 4,28.0,9.0,10.0
+Management variables (Water management),Water source (indirect natural),NV,Canal from sea/river: 2,20.0,3.0,34.0
+Management variables (Water management),Water source (indirect natural),NV,Treated water: 1,19.0,2.0,0.0
+Management variables (Water management),Water source (indirect natural),NV,If not indirect natural: 0,83.0,12.0,13.0
+Management variables (Water management),Water coming via other farms,BV,No: 0,122.0,17.0,47.0
+Management variables (Water management),Water coming via other farms,BV,Yes: 1,28.0,9.0,10.0
+Management variables (Water management),Reservoir,BV,No: 0,135.0,25.0,57.0
+Management variables (Water management),Reservoir,BV,Yes: 1,15.0,1.0,0.0
+Management variables (Water management),Frequency of water exchange,NV,≤ 7 – 28 days: 4,43.0,17.0,26.0
+Management variables (Water management),Frequency of water exchange,NV,29 – 42 days: 3,49.0,3.0,7.0
+Management variables (Water management),Frequency of water exchange,NV,> 42 days: 2,14.0,1.0,6.0
+Management variables (Water management),Frequency of water exchange,NV,No exchange: 1,44.0,5.0,18.0
+Management variables (Water management),Same passes for inlet/outlet,BV,No: 0,65.0,8.0,7.0
+Management variables (Water management),Same passes for inlet/outlet,BV,Yes: 1,85.0,18.0,50.0
+Management variables (Culture management),Culture method,NV,Monoculture: 4,20.0,4.0,1.0
+Management variables (Culture management),Culture method,NV,Polyculture (shrimp with prawn): 3,34.0,10.0,6.0
+Management variables (Culture management),Culture method,NV,Polyculture (shrimp with fish): 1,96.0,12.0,50.0
+Management variables (Culture management),Source of PL,NV,Mixed source or non-registered private hatchery: 3,19.0,1.0,7.0
+Management variables (Culture management),Source of PL,NV,Registered private hatchery: 2,99.0,17.0,48.0
+Management variables (Culture management),Source of PL,NV,Wild: 1,32.0,8.0,2.0
+Management variables (Culture management),Stocking density,CV,Continuous variable,229.7,208.7,257.1
+Management variables (Culture management),Stocking age,CV,Continuous variable,13.8,22.9,16.0
+Management variables (Culture management),Quality of PL,NV,Low: 3,9.0,2.0,1.0
+Management variables (Culture management),Quality of PL,NV,Medium: 2,115.0,23.0,56.0
+Management variables (Culture management),Quality of PL,NV,High: 1,26.0,1.0,0.0
+Management variables (Culture management),Crop rotation,BV,No: 0,82.0,11.0,26.0
+Management variables (Culture management),Crop rotation,BV,Yes: 1,68.0,15.0,31.0
+Management variables (Feed management),Types of feed use,NV,Live food: 5,12.0,1.0,20.0
+Management variables (Feed management),Types of feed use,NV,Homemade pellet feed: 4,25.0,9.0,7.0
+Management variables (Feed management),Types of feed use,NV,Mixed use of homemade and commercial pellet feed: 3,40.0,12.0,8.0
+Management variables (Feed management),Types of feed use,NV,Formulated commercial pellet feed: 2,50.0,4.0,3.0
+Management variables (Feed management),Types of feed use,NV,No: 1,23.0,0.0,19.0
+Management variables (Feed management),Use of feed additives,BV,No: 0,94.0,6.0,43.0
+Management variables (Feed management),Use of feed additives,BV,Yes: 1,56.0,20.0,14.0
+Management variables (Biosecurity management),Bird scare net,BV,No: 0,141.0,25.0,57.0
+Management variables (Biosecurity management),Bird scare net,BV,Yes: 1,9.0,1.0,0.0
+Management variables (Biosecurity management),Crab fence,BV,No: 0,131.0,24.0,57.0
+Management variables (Biosecurity management),Crab fence,BV,Yes: 1,19.0,2.0,0.0
+Management variables (Biosecurity management),Foot bath,BV,No: 0,131.0,24.0,57.0
+Management variables (Biosecurity management),Foot bath,BV,Yes: 1,19.0,2.0,0.0
+Management variables (Biosecurity management),Limited access,BV,No: 0,131.0,23.0,54.0
+Management variables (Biosecurity management),Limited access,BV,Yes: 1,19.0,3.0,3.0
+Management variables (Biosecurity management),Same equipment for whole farm,BV,No: 0,31.0,2.0,0.0
+Management variables (Biosecurity management),Same equipment for whole farm,BV,Yes: 1,119.0,24.0,57.0
